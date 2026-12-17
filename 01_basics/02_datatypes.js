@@ -19,4 +19,6 @@ let age = 21
 let isStudent = true 
 let state;
 
+let s1 = "man This is the change"
+
 console.log(typeof undefined) 
