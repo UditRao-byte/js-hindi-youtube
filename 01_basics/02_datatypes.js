@@ -18,6 +18,7 @@ let name = "udit"
 let age = 21
 let isStudent = true 
 let state;
+let man;
 
 let s1 = "man This is the change"
 
